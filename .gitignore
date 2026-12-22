@@ -1,0 +1,5 @@
+.env
+test_results.json
+venv311
+persianQuAd
+__pycache__/

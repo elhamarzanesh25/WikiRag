@@ -1,0 +1,6 @@
+{
+  "name": "WikiRAG Chat",
+  "description": "Modern dark glassmorphic Persian-capable Wikipedia RAG Q&A chat interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
